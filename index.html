@@ -5,28 +5,100 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Головна сторінка мого першого сайту.">
     <title>Мій перший HTML-сайт</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="index.html">Головна</a>
-            <a href="pages/about.html">Про мене</a>
-            <a href="pages/contact.html">Контакти</a>
-        </nav>
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">Олексій<span>Козаченко</span></div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Головна</a></li>
+                    <li><a href="pages/about.html" class="nav-link">Про мене</a></li>
+                    <li><a href="pages/contact.html" class="nav-link">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Мій перший HTML-сайт</h1>
-        <p>Ласкаво просимо! Це моя перша спроба створити веб-сторінку за допомогою HTML та CSS.</p>
-        <section>
-            <h2>Про цей проект</h2>
-            <p>Тут я буду ділитися своїми успіхами.</p>
+    <main class="container">
+        <section class="hero-section card">
+            <h1>Мій перший HTML-сайт</h1>
+            <p>Ласкаво просимо! Це моя перша спроба створити веб-сторінку за допомогою <strong>HTML</strong> та <em>CSS</em>. Вивчення веб-технологій відкриває безліч можливостей для творчості та професійного розвитку.</p>
+        </section>
+
+        <div class="two-column">
+            <section class="content-block card">
+                <h2>Про цей проект</h2>
+                <p>Тут я буду ділитися своїми успіхами у навчанні, розробці та освоєнні Front-end технологій.</p>
+                
+                <h3>Мої найближчі цілі:</h3>
+                <ul class="styled-list">
+                    <li>Опанувати блочну модель CSS</li>
+                    <li>Навчитися будувати адаптивні сітки</li>
+                    <li>Зрозуміти логіку роботи селекторів</li>
+                </ul>
+
+                <h3>Черговість вивчення:</h3>
+                <ol class="ordered-list">
+                    <li>Семантична розмітка HTML5</li>
+                    <li>Каскадні таблиці стилів CSS3</li>
+                    <li>Адаптивний дизайн (Media Queries)</li>
+                </ol>
+            </section>
+
+            <aside class="sidebar-block card">
+                <h2>Візуалізація</h2>
+                <figure class="project-figure">
+                    <img src="https://picsum.photos/400/250" alt="Робочий простір програміста" width="400" height="250" class="responsive-img">
+                    <figcaption>Створення стильного інтерфейсу в процесі розробки</figcaption>
+                </figure>
+            </aside>
+        </div>
+
+        <section class="table-section card">
+            <h2>План практичних робіт</h2>
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <caption>Графік виконання практичних завдань</caption>
+                    <thead>
+                        <tr>
+                            <th>Номер роботи</th>
+                            <th>Тема</th>
+                            <th>Завдання</th>
+                            <th>Статус</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Практична №1</td>
+                            <td>GIT</td>
+                            <td>HTML5</td>
+                            <td>Виконано</td>
+                        </tr>
+                        <tr>
+                            <td>Практична №2</td>
+                            <td>Основні поняття Всесвітньої мережі (WWW) та Інтернету</td>
+                            <td>CSS3, Flexbox</td>
+                            <td>Виконано</td>
+                        </tr>
+                        <tr>
+                            <td>Практична №3</td>
+                            <td>СSS</td>
+                            <td>Media Queries, JS</td>
+                            <td>Виконано</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Козаченко Олексій</p>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Козаченко Олексій</p>
+        </div>
     </footer>
 </body>
 </html>

@@ -1,46 +1,84 @@
-<form action="./submit.html" method="get" class="contact-form">
-    <h2>Зв’яжіться зі мною</h2>
-    
-    <div class="form-group">
-        <label for="name">Ім’я (обов’язково):</label>
-        <input id="name" name="name" type="text" required minlength="2" maxlength="30" placeholder="Ваше ім'я">
-    </div>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Форма зворотного зв'язку з Олексієм.">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">Олексій<span>Козаченко</span></div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">Головна</a></li>
+                    <li><a href="about.html" class="nav-link">Про мене</a></li>
+                    <li><a href="contact.html" class="nav-link active">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <div class="form-group">
-        <label for="email">Email (обов’язково):</label>
-        <input id="email" name="email" type="email" required placeholder="example@email.com">
-    </div>
+    <main class="container">
+        <section class="card">
+            <form action="./submit.html" method="get" class="contact-form">
+                <h2>Зв’яжіться зі мною</h2>
+                
+                <div class="form-group">
+                    <label for="name">Ім’я (обов’язково):</label>
+                    <input id="name" name="name" type="text" required minlength="2" maxlength="30" placeholder="Ваше ім'я">
+                </div>
 
-    <div class="form-group">
-        <label for="topic">Тема:</label>
-        <select id="topic" name="topic">
-            <option value="study">Навчання</option>
-            <option value="work">Співпраця</option>
-            <option value="other">Інше</option>
-        </select>
-    </div>
+                <div class="form-group">
+                    <label for="email">Email (обов’язково):</label>
+                    <input id="email" name="email" type="email" required placeholder="example@email.com">
+                </div>
 
-    <fieldset>
-        <legend>Зручний спосіб зв’язку</legend>
-        <label class="radio-label">
-            <input type="radio" name="contactWay" value="email" checked> Email
-        </label>
-        <label class="radio-label">
-            <input type="radio" name="contactWay" value="phone"> Телефон
-        </label>
-    </fieldset>
+                <div class="form-group">
+                    <label for="topic">Тема:</label>
+                    <select id="topic" name="topic">
+                        <option value="study">Навчання</option>
+                        <option value="work">Співпраця</option>
+                        <option value="other">Інше</option>
+                    </select>
+                </div>
 
-    <div class="form-group">
-        <label for="message">Повідомлення:</label>
-        <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення..."></textarea>
-    </div>
+                <fieldset class="form-fieldset">
+                    <legend>Зручний спосіб зв’язку</legend>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="contactWay" value="email" checked> Email
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="contactWay" value="phone"> Телефон
+                        </label>
+                    </div>
+                </fieldset>
 
-    <div class="form-group checkbox-group">
-        <label>
-            <input type="checkbox" name="agree" required>
-            Погоджуюсь з правилами
-        </label>
-    </div>
+                <div class="form-group">
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення..."></textarea>
+                </div>
 
-    <button type="submit" class="submit-btn">Надіслати</button>
-</form>
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="agree" required>
+                        <span>Погоджуюсь з правилами</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Козаченко Олексій</p>
+        </div>
+    </footer>
+</body>
+</html>
